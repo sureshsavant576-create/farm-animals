@@ -43,3 +43,5 @@ resource "docker_container" "web_server" {
 
 // docker images
 //docker ps
+
+//AMD64
