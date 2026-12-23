@@ -1,0 +1,10 @@
+terraform -version Check version
+terraform init Initialize
+terraform fmt Format
+terraform validate Validate
+terraform plan Preview changes
+terraform apply Create/update
+terraform state list List resources
+terraform show Display state
+terraform destroy Destroy resources
+docker ps Check running containers
